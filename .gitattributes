@@ -1,0 +1,5 @@
+**/cmake-build-*/** linguist-vendored
+**/.idea/** linguist-vendored
+*.c linguist-language=C
+*.h linguist-language=C
+*.cpp linguist-language=C
