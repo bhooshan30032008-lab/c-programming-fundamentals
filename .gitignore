@@ -1,0 +1,8 @@
+@"
+cmake-build-*/
+.idea/
+.vscode/
+CMakeLists.txt
+*.exe
+*.out
+"@ | Set-Content -Encoding UTF8 .gitignore
