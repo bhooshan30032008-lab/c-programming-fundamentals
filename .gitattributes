@@ -1,7 +1,6 @@
-cmake-build-debug/ linguist-vendored
-cmake-build-release/ linguist-vendored
-.idea/ linguist-vendored
-CMakeLists.txt linguist-vendored
+*cmake-build* linguist-vendored
+*.idea* linguist-vendored
+*CMakeLists.txt linguist-vendored
 *.cmake linguist-vendored
 *.c linguist-language=C
 *.h linguist-language=C
